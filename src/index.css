@@ -1,0 +1,63 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/geist";
+
+
+
+@theme {
+  --font-sans: "Nunito Variable", sans-serif;
+  --font-fredoka: "Fredoka Variable", sans-serif;
+}
+
+body {
+  font-family: "Nunito Variable", sans-serif;
+  background-color: #fff6ee;
+}
+
+.border-navy {
+  border: 1px solid #1b2a4a1f;
+}
+
+.border-mute{
+  border: 1px solid #FFF6EE3D;
+}
+
+.pry {
+  color: #1b2a4a;
+}
+
+.muted {
+  color: #5a6378;
+}
+
+.regular{
+  font-size: 16px;
+}
+
+.sec{
+  color: #FFF6EE;
+}
+
+.btn{
+  width: 374px;
+  height: 52px;
+  border-radius: 12px;
+  border: none;
+  padding: 0 6px;
+  gap: 8px;
+  background-color: #C2461F;
+}
+
+.btn:disabled{
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn:hover{
+  background-color: #c14b27;
+}
+
+.border-orange{
+  border: 2px solid #C2461F ;
+}
